@@ -7,6 +7,11 @@
       "name": "rainbow-working",
       "source": "./plugins/rainbow-working",
       "description": "Shows a flowing rainbow band above the prompt and a rainbow spinner word while Claude is working"
+    },
+    {
+      "name": "clawd-reply-color",
+      "source": "./plugins/clawd-reply-color",
+      "description": "Draws Claude's reply text in the Clawd orange in the terminal"
     }
   ]
 }

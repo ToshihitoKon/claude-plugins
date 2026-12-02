@@ -1,0 +1,17 @@
+{
+  "name": "clawd-reply-color",
+  "version": "0.1.0",
+  "description": "Draws Claude's reply text in the Clawd orange in the terminal",
+  "author": { "name": "ToshihitoKon" },
+  "license": "MIT",
+  "repository": "https://github.com/ToshihitoKon/claude-plugins",
+  "userConfig": {
+    "color": {
+      "type": "string",
+      "title": "Reply text color",
+      "description": "auto: bright on dark themes, clawd on light themes. clawd: the theme's Clawd orange. bright: #F9B694.",
+      "default": "auto",
+      "options": ["auto", "clawd", "bright"]
+    }
+  }
+}
