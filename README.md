@@ -10,6 +10,8 @@ ToshihitoKon's Claude Code plugin marketplace.
 
 - [clawd-reply-color](plugins/clawd-reply-color/): draws the prose of Claude's replies in the terminal in an orange close to Clawd, with the shade picked in `/config`.
 
+  ![A reply drawn by clawd-reply-color](plugins/clawd-reply-color/screenshot.webp)
+
 ## Install
 
 At the prompt of a terminal session:

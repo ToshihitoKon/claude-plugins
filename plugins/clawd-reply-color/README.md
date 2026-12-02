@@ -2,6 +2,8 @@
 
 A Claude Code mod that draws the prose of Claude's replies in the terminal in an orange close to Clawd, the mascot on the Claude Code startup screen, so replies stand apart from your prompts and tool output.
 
+![A reply drawn by clawd-reply-color with the bright color](screenshot.webp)
+
 In each reply:
 
 - paragraphs and headings are drawn in the orange; headings keep their bold (and h1 its underline)
