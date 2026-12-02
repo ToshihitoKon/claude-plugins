@@ -8,6 +8,8 @@ ToshihitoKon's Claude Code plugin marketplace.
 
   ![rainbow-working while Claude is working](plugins/rainbow-working/screenshot.webp)
 
+- [clawd-reply-color](plugins/clawd-reply-color/): draws the prose of Claude's replies in the terminal in an orange close to Clawd, with the shade picked in `/config`.
+
 ## Install
 
 At the prompt of a terminal session:
