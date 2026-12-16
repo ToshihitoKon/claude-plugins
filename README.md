@@ -12,6 +12,8 @@ ToshihitoKon's Claude Code plugin marketplace.
 
   ![A reply drawn by clawd-reply-color](plugins/clawd-reply-color/screenshot.webp)
 
+- [sarcasm](plugins/sarcasm/): switches Claude's replies to a sarcastic voice modeled on GLaDOS from Portal with `/sarcasm:on`, and back with `/sarcasm:off`.
+
 ## Install
 
 At the prompt of a terminal session:
