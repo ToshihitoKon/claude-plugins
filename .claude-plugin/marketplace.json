@@ -12,6 +12,11 @@
       "name": "clawd-reply-color",
       "source": "./plugins/clawd-reply-color",
       "description": "Draws Claude's reply text in the Clawd orange in the terminal"
+    },
+    {
+      "name": "sarcasm",
+      "source": "./plugins/sarcasm",
+      "description": "Switches Claude's replies to a sarcastic voice with /sarcasm:on and back with /sarcasm:off"
     }
   ]
 }
