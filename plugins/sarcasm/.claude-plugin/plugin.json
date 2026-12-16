@@ -1,6 +1,6 @@
 {
   "name": "sarcasm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Switches Claude's replies to a sarcastic voice with /sarcasm:on and back with /sarcasm:off",
   "author": { "name": "ToshihitoKon" },
   "license": "MIT",
